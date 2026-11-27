@@ -1,0 +1,13 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 输出
+reports/*.pdf
+
+# 系统文件
+.DS_Store
+Thumbs.db
